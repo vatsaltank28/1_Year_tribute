@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-purple: #9d4edd;
+  --color-hot-pink: #ff006e;
+  --color-sunny-yellow: #ffbe0b;
+  --color-lime: #8338ec; /* Changed to match theme? Let's use real lime */
+  --color-bright-lime: #cbf3f0;
+
+  --font-display: 'Fredoka', sans-serif;
+  --font-body: 'Balsamiq Sans', cursive;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: #1a1a1a;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
